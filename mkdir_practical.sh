@@ -1,17 +1,17 @@
 #!/bin/bash
 
-echo "Creating a single directory..."
+echo 
 
 mkdir bscit
 
-echo "Creating parent directories..."
+echo 
 
 mkdir -p /home/user/my_folder/sub_folder
 
-echo "Creating multiple directories..."
+echo 
 
 mkdir projects documents downloads
 
-echo "Listing directories..."
+echo 
 
 ls
